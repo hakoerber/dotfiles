@@ -77,7 +77,10 @@ pub const APPLICATION_PACKAGES: TreeRoot<&str, &[&'static str]> = if cfg!(featur
         )),
         Node((
             "k8s",
-            &[Leaf(("kubectl", &["kubectl"])), Leaf(("cmctl", &["cmctl"]))],
+            &[
+                Leaf(("kubectl", &["kubectl"])),
+                Leaf(("kubectl-cert-manager", &["kubectl-cert-manager"])),
+            ],
         )),
         Leaf(("curl", &["curl"])),
         Leaf(("wget", &["wget"])),
