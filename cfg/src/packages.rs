@@ -75,6 +75,10 @@ pub const APPLICATION_PACKAGES: TreeRoot<&str, &[&'static str]> = if cfg!(featur
                 Leaf(("kolourpaint", &["kolourpaint"])),
             ],
         )),
+        Node((
+            "k8s",
+            &[Leaf(("kubectl", &["kubectl"])), Leaf(("cmctl", &["cmctl"]))],
+        )),
         Leaf(("curl", &["curl"])),
         Leaf(("wget", &["wget"])),
         Leaf(("jq", &["jq"])),
@@ -131,7 +135,6 @@ pub const APPLICATION_PACKAGES: TreeRoot<&str, &[&'static str]> = if cfg!(featur
         Leaf(("musescore", &["musescore"])),
         Leaf(("mpv", &["mpv"])),
         Leaf(("terraform", &["terraform", "terragrunt", "tflint"])),
-        Leaf(("kubectl", &["kubectl"])),
         Leaf(("chromium", &["chromium"])),
         Leaf(("go", &["go", "gopls", "delve", "golangci-lint"])),
         Leaf(("mariadb-client", &["mariadb-clients"])),
